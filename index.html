@@ -1,19 +1,20 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="google-site-verification" content="GrKbrIV06mol3RJ3CornYLWm0HSUGzmROncZmdhi7xA" />
-    <title>rclone-vugar</title>
+    <title>Rclone UI Personal</title>
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
-        
+
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI',
+                Roboto, Arial, sans-serif;
             line-height: 1.6;
             color: #333;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
@@ -23,7 +24,7 @@
             justify-content: center;
             padding: 20px;
         }
-        
+
         .container {
             background: white;
             border-radius: 8px;
@@ -74,11 +75,6 @@
             text-decoration: none;
             border-radius: 5px;
             font-size: 1em;
-            transition: background 0.3s ease;
-        }
-
-        .cta a:hover {
-            background: #764ba2;
         }
 
         footer {
@@ -93,32 +89,47 @@
 </head>
 <body>
     <div class="container">
-        <h1>rclone-vugar</h1>
+        <h1>Rclone UI Personal</h1>
+
         <p>
-            <strong>rclone-vugar</strong> is a personal-use configuration of
-            <a href="https://rclone.org" target="_blank" rel="noopener">rclone</a>, the open-source
-            command-line tool for managing and syncing files across cloud storage providers. This
-            instance is used by a single individual to keep files synchronized between their own
-            local device and their own Google Drive account — for example, backing up a local
-            folder to Drive, mirroring a Drive folder locally, or moving files between the two from
-            the command line.
+            Rclone UI Personal is a personal-use application based on
+            <a href="https://rclone.org" target="_blank" rel="noopener">
+            Rclone</a>. It provides a graphical interface for managing
+            personal cloud storage accounts.
         </p>
 
-        <h2>What this app does</h2>
+        <h2>What this application does</h2>
         <ul>
-            <li>Lists, uploads, downloads, renames, moves, and deletes files and folders in the user's own Google Drive, as directed by rclone commands the user runs locally.</li>
-            <li>Compares file metadata (size, checksum, modified time) between the local device and Google Drive to perform efficient, incremental sync operations.</li>
-            <li>Runs entirely on the user's own device — there is no hosted server, backend, or web service associated with this app.</li>
+            <li>Connects to multiple personal Google Drive accounts
+                through Google's OAuth authorization system.</li>
+            <li>Allows the account owner to browse, upload, download,
+                copy, move, rename, and manage files.</li>
+            <li>Supports transferring files between local storage
+                and connected cloud storage accounts.</li>
+            <li>Is intended exclusively for the owner's personal use.</li>
         </ul>
 
-        <h2>Why it requests access to your Google data</h2>
+        <h2>Google account access</h2>
         <p>
-            To do the above, this app requests Google OAuth scopes for Google Drive file access
-            (<code>drive</code>), read-only Drive metadata (<code>drive.metadata.readonly</code>),
-            and read-only Google Docs metadata (<code>docs</code>), so it can find, compare, and
-            transfer files during sync operations. It does not request any data beyond what these
-            file-sync features need, and it does not use your data for advertising, sell it, or
-            share it with third parties. See the Privacy Policy below for full details.
+            The application requests Google Drive access so that
+            the owner can manage files in their own Google Drive
+            accounts. Access is granted by the account owner through
+            Google's OAuth authorization process.
+        </p>
+
+        <p>
+            The application is not intended to provide services
+            to other users. It does not use Google Drive data
+            for advertising or sell personal information.
+        </p>
+
+        <h2>Data and privacy</h2>
+        <p>
+            Google account authorization is managed through
+            Google's OAuth system. Files are accessed only
+            to perform operations initiated by the owner.
+            Please refer to the Privacy Policy for more information
+            about data access and handling.
         </p>
 
         <div class="cta">
@@ -126,8 +137,9 @@
         </div>
 
         <footer>
-            <p>&copy; 2026 rclone-vugar. Personal use application.</p>
+            Personal-use application. Not affiliated with Google.
         </footer>
     </div>
 </body>
 </html>
+
